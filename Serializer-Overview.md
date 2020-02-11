@@ -3,6 +3,6 @@ Curator has a custom multi-format `serializer` with a built in `DSL`. This enabl
 
 ## USAGE
 
-* [Adapters](https://github.com/boston-library/curator/wiki/Adapters)
+* [Adapters](https://github.com/boston-library/curator/wiki/Serializer----Adapters)
 * [Schemas](#)
 * [DSL](#)
