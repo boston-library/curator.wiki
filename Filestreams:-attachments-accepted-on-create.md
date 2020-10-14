@@ -8,6 +8,7 @@ The documentation below describes what file attachment types may be submitted wh
 :document_master
 :text_plain
 :metadata_foxml
+:characterization
 ```
 **Document**
 ```
@@ -15,12 +16,14 @@ The documentation below describes what file attachment types may be submitted wh
 :document_access
 :metadata_foxml
 :image_thumbnail_300
+:characterization
 ```
 **Ereader**
 ```
 :ebook_access
 :metadata_foxml
 :image_thumbnail_300
+:characterization
 ```
 **Image**
 ```
@@ -34,7 +37,7 @@ The documentation below describes what file attachment types may be submitted wh
 :text_plain
 :metadata_foxml
 :image_thumbnail_300
-
+:characterization
 ```
 **Metadata**
 ```
@@ -51,6 +54,7 @@ The documentation below describes what file attachment types may be submitted wh
 :text_plain
 :text_coordinates_master
 :metadata_foxml
+:characterization
 ```
 **Video**
 ```
@@ -61,4 +65,5 @@ The documentation below describes what file attachment types may be submitted wh
 :video_master
 :metadata_foxml
 :image_thumbnail_300
+:characterization
 ```
