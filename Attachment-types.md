@@ -18,7 +18,7 @@ Attachment type | Description | MIME | Fedora datastream equivalent
 `:metadata_ia` | InternetArchive object metadata | xml | iaMeta 
 `:metadata_ia_scan` | InternetArchive scan info | xml | scanData
 `:metadata_marc_xml` | MARC XML record | xml | marcXML
-`:metadata_mods` | MODS XML record | descMetadata
+`:metadata_mods` | MODS XML record | xml | descMetadata
 `:metadata_oai` | harvested metadata record | xml | oaiMetadata
 `:text_coordinates_access` | JSON text/coordinate data to support highlighting in book reader | json | djvuCoords 
 `:text_coordinates_master` | standardized text/coordinate data (ALTO, DJVU) | xml | djvuXML
