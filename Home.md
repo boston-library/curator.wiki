@@ -10,6 +10,12 @@ This project is currently under **heavy** development and the descriptions in th
 ### Models
 * TBD
 
+### Filestreams & Attachments
+* [Attachment types](https://github.com/boston-library/curator/wiki/Attachment-types) - The definitive list of ActiveStorage attachment types and what file types they represent
+* [Attachments accepted on create](https://github.com/boston-library/curator/wiki/Filestreams:-attachments-accepted-on-create) - Guide to what file attachment types may be submitted when creating a new `Curator::Filestreams` object
+* [Derivatives to create](https://github.com/boston-library/curator/wiki/Filestreams:-derivatives-to-create) - Guide to derivative files that should be automatically created on ingest for each filestream type
+* [Required attachments](https://github.com/boston-library/curator/wiki/Filestreams:-required-attachments) - Attachments required for a filestream's `processing_state` to be considered `complete`
+
 ### Indexing
 * TBD
 
