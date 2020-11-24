@@ -20,7 +20,9 @@ The documentation below describes what file attachment types may be submitted wh
 ```
 **Ereader**
 ```
-:ebook_access
+:ebook_access_epub
+:ebook_access_mobi
+:ebook_access_daisy
 :metadata_foxml
 :image_thumbnail_300
 :characterization
