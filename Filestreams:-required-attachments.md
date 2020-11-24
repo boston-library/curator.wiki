@@ -15,7 +15,8 @@ In order to be considered `complete`, each filestream should have the following 
 
 **Ereader**
 ```
-:ebook_access 
+any of:
+[:ebook_access_epub, :ebook_access_mobi, :ebook_access_daisy]
 :characterization
 ```
 
