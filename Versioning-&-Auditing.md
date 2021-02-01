@@ -61,10 +61,17 @@ desc.save!
 
 ### Implementation Notes
 
+**Events triggering new versions**
 * We don't create versions on `create` events for most classes. This is because PaperTrail only stores previous versions, and the previous version of a newly-created object is `nil`.
 * However, we DO create versions on `create` for `Curator::Mapping::*` classes, because this is necessary for being able to restore `Metastreams::Descriptive` to a previous state. (For example, we add new subjects, then want to roll back `Descriptive` to a state before those subjects and their associated mappings were created.)
 * Updates to any `Metastreams::*` object will create a new version of the parent `DigitalObject` or `FileSet`.
+
+**Limitations on restoring versions**
 * `Metastreams::Descriptive` cannot be fully restored to a previous version by rolling back `DigitalObject` (via `reify(has_one: true)`), because nested associations are not rolled back -- so all `ControlledTerms`<->`Descriptive` associations are untouched.
-* However, rolling back DigitalObject (via `reify(has_one: true)`) will roll back changes to `Administrative` and `Workflow` objects.
+* However, rolling back a `DigitalObject` (via `reify(has_one: true)`) will roll back changes to `Administrative` and `Workflow` objects.
+* Restoring a previous version of a `DigitalObject` will not remove any `FileSet` objects or `ExemplaryImage` mappings that were not attached to the previous version of the `DigitalObject`.
 * Restoring a previous version of a `FileSet::*` object will not remove any `ActiveStorage::Attachment` objects that were not attached to the previous version of the `FileSet`.
+
+### Outstanding to-do
+* More sophisticated tracking of the user responsible for changes (set by `Curator::ApplicationController#user_for_paper_trail`)
 * We currently do not limit the number of versions tracked by PaperTrail. We'll need to monitor the size of the `versions` table in production to make sure it doesn't get out of hand.
