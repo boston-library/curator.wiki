@@ -1,4 +1,3 @@
-# Attachments: Naming Conventions
 File naming conventions for primary and derivative files.
 
 ### Primary
