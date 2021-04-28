@@ -23,7 +23,7 @@ Attachment type | Description | MIME | Fedora datastream equivalent | bucket
 `:metadata_mods` | MODS XML record | xml | descMetadata | primary
 `:metadata_oai` | harvested metadata record | xml | oaiMetadata | primary
 `:text_coordinates_access` | JSON text/coordinate data to support highlighting in book reader | json | djvuCoords | derivatives
-`:text_coordinates_master` | standardized text/coordinate data (ALTO, DJVU) | xml | djvuXML | primary
+`:text_coordinates_primary` | standardized text/coordinate data (ALTO, DJVU) | xml | djvuXML | primary
 `:text_plain` | plain text transcript | txt | ocrMaster | derivatives
 `:video_access` | video file for streaming player | mp4 | accessMaster (Bplmodels::VideoFile) | derivatives
 `:video_primary` | original video file | mov | productionMaster (Bplmodels::VideoFile) | primary
