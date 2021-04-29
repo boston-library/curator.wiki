@@ -8,7 +8,8 @@ Syntax:
 
 Example:
 ```
-image/commonwealth:a1b2c3d4e/06_01_012345.tif 
+images/commonwealth:a1b2c3d4e/06_01_012345.tif
+videos/commonwealth:z0y9x8w7v/06_01_012345.tif
 ```
 
 ### Derivatives
