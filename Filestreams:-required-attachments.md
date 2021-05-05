@@ -8,8 +8,9 @@ In order to be considered `complete`, each filestream should have the following 
 
 **Document**
 ```
-:document_access
-:image_thumbnail_300
+any of:
+[:document_access, :text_plain]
+:image_thumbnail_300 (if :document_access exists)
 :characterization
 ```
 
