@@ -64,7 +64,8 @@ The documentation below describes what file attachment types may be submitted wh
 :document_access
 :document_master
 :text_plain
-:video_access
+:video_access_mp4
+:video_access_webm
 :video_master
 :metadata_foxml
 :image_thumbnail_300
