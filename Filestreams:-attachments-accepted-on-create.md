@@ -14,6 +14,7 @@ The documentation below describes what file attachment types may be submitted wh
 ```
 :document_master
 :document_access
+:text_plain
 :metadata_foxml
 :image_thumbnail_300
 :characterization
