@@ -15,7 +15,7 @@ Attachment type | Description | MIME | Fedora datastream equivalent | bucket
 `:image_primary` | original image scan | tif | productionMaster (Bplmodels::ImageFile) | primary
 `:image_negative_primary` | original 16-bit negative scan | tif | preProductionMaster | primary
 `:image_service` | JPEG 2000 for image server | jp2 | accessMaster | derivatives
-`:image_thumbnail_300` | thumbnail image for search results | jpg | thumbnail300 | derivatives
+`:image_thumbnail_300` | thumbnail image for search results | jpg, png | thumbnail300 | derivatives
 `:metadata_foxml` | export of Fedora object metadata | xml | n/a | primary
 `:metadata_ia` | InternetArchive object metadata | xml | iaMeta | primary 
 `:metadata_ia_scan` | InternetArchive scan info | xml | scanData | primary
