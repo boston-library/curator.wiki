@@ -25,7 +25,7 @@ created with | derivatives
 
 created with | derivatives
 -------------|-------------
-`:ebook_access` | `[:characterization, :image_thumbnail_300]`
+`:ebook_access_epub` | `[:characterization, :image_thumbnail_300]`
 
 ***
 
