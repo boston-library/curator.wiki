@@ -50,6 +50,7 @@ created with | derivatives
 ***
 
 **Metadata**
+
 created with | derivatives
 -------------|-------------
 `:metadata_oai` | `:image_thumbnail_300`
