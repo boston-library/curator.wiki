@@ -13,7 +13,7 @@ Attachment type | Description | MIME | Fedora datastream equivalent | bucket
 `:image_access_800` | medium-size image for display | jpg | access800 | derivatives
 `:image_georectified_primary` | georectified original | tif | georectifiedMaster | derivatives
 `:image_primary` | original image scan | tif | productionMaster (Bplmodels::ImageFile) | primary
-`:image_negative_primary` | original 16-bit negative scan | tif | preProductionMaster | primary
+`:image_negative_primary` | original 16-bit negative scan | tif | preProductionNegativeMaster | primary
 `:image_service` | JPEG 2000 for image server | jp2 | accessMaster | derivatives
 `:image_thumbnail_300` | thumbnail image for search results | jpg, png | thumbnail300 | derivatives
 `:metadata_foxml` | export of Fedora object metadata | xml | n/a | primary
