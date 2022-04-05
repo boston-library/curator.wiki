@@ -9,4 +9,5 @@ Attributes:
 | page_label | String | single |  |  |  |  |  | true |
 | page_type | String | single |  |  |  |  |  | true |
 | hand_side | String | single |  | true | ["right", "left"] |  |  | true |
-
+| administrative | [Metastreams::Administrative](https://github.com/boston-library/curator/wiki/Data-model:-Metastreams::Administrative) | single |  |  |  |  |  |  |
+| workflow | [Metastreams::Workflow](https://github.com/boston-library/curator/wiki/Data-model:-Metastreams::Workflow) | single |  |  |  |  |  |  |
