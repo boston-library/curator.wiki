@@ -35,6 +35,19 @@ Represents a group of related files that serve as a digital surrogate for a comp
     "file_set_of": {
       "ark_id": "bpl-dev:9p290b01g"
     },
+    "metastreams": {
+      "administrative": {
+        "harvestable": true,
+        "destination_site": [
+          "commonwealth"
+        ],
+        "hosting_status": "hosted"
+      },
+      "workflow": {
+        "processing_state": "complete",
+        "ingest_origin": "AllSupportedMODS-TestForDev_DC3.xls"
+      }
+    }
   }
 }
 ```
