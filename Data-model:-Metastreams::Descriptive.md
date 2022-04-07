@@ -35,6 +35,8 @@ Represents a group of related files that serve as a digital surrogate for a comp
 | subsubseries | String | single |  |  |  |  | true | true |
 | subsubsubseries | String | single |  |  |  |  | true | true |
 | physical_location | [ControlledTerms::Name](https://github.com/boston-library/curator/wiki/Data-model:-ControlledTerms::Name) | single |  |  |  |  | true | true |
+| physical_location_department | String | single |  |  |  |  | true | true |
+| physical_location_shelf_locator | String | single |  |  |  |  | true | true |
 | related | [DescriptiveFieldSets::Related](https://github.com/boston-library/curator/wiki/Data-model:-DescriptiveFieldSets::Related) | single |  |  |  |  | true | true |
 | rights | String | single |  |  |  |  |  | true |
 | access_restrictions | String | single |  |  |  |  |  | true |
