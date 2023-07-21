@@ -9,7 +9,7 @@ This project is currently under **heavy** development and the descriptions in th
 * [Versioning & Auditing](https://github.com/boston-library/curator/wiki/Versioning-&-Auditing)
 
 ### Models
-* TBD
+* [Data model](https://github.com/boston-library/curator/wiki/Data-model)
 
 ### Filestreams & Attachments
 * [Attachment types](https://github.com/boston-library/curator/wiki/Attachment-types) - The definitive list of ActiveStorage attachment types and what file types they represent
