@@ -54,6 +54,7 @@ obj.save!
 
 # with associations
 # pass args to #reify depending on what associations should also be restored or removed when object is rolled back
+# WARNING: This doesn't seem to be working as of Nov. 2025. Need to revisit this!
 desc = obj.descriptive
 desc = desc.versions.last.reify(has_many: true, has_one: true, belongs_to: true, mark_for_destruction: true, unversioned_attributes: :ignore)
 desc.save!
