@@ -1,15 +1,18 @@
 A single binary file, which is an `attachment` of a [Filestreams::FileSet](https://github.com/boston-library/curator/wiki/Data-model:-Filestreams::FileSet).
 
+For more info about attachments, see [Attachment types](https://github.com/boston-library/curator/wiki/Attachment-types).
+
+
 **Attributes:**
 | name | expected value | cardinality | required? | controlled? | controlled value source | content standard | searchable? | editable via API? |
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| key | String | single | true |  |  |  |  |  |
+| key | String | single | true | true | [Attachments: key naming conventions](https://github.com/boston-library/curator/wiki/Attachments:-key-naming-conventions) |  |  |  |
 | filename | String | single | true |  |  |  |  |  |
 | content_type | String | single | true |  |  |  |  |  |
 | metadata | String (serialized JSON) | single |  |  |  |  |  |  |
-| service_name | String | single | true |  |  |  |  |  |
+| service_name | String | single | true | true | ["primary", "derivatives"] |  |  |  |
 | byte_size | Integer | single | true |  |  |  |  |  |
-| checksum | String | single | true |  |  |  |  |  |
+| checksum | String | single | true |  |  | base64-encoded MD5 |  |  |
 
 
 **JSON Serialization:**
